@@ -1,0 +1,162 @@
+@use '../../styles/variables' as *;
+
+.map-object-card {
+  &__card-wrapper {
+    position: fixed;
+    top: 136px;
+    left: 436px;
+    width: 404px;
+    max-width: calc(100% - 32px);
+    max-height: calc(100% - 158px);
+    overflow: auto;
+    background-color: $input-background;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+
+    &--left-view {
+      left: 84px;
+    }
+
+    &--mobile-view {
+      top: 50%;
+      left: 50%;
+      max-width: 95%;
+      max-height: 95%;
+      transform: translate(-50%, -50%);
+      z-index: 1003;
+    }
+  }
+
+  &__card-header {
+    position: relative;
+  }
+
+  &__img-wrapper {
+    position: relative;
+
+    &--back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.6));
+    }
+  }
+
+  &__img {
+    width: 100%;
+  }
+
+  &__close-icon {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    cursor: pointer;
+    color: $white;
+  }
+
+  &__external-link {
+    display: flex;
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    align-items: center;
+    color: $white;
+    cursor: pointer;
+  }
+
+  &__external-link-text {
+    color: $white;
+    text-transform: uppercase;
+  }
+
+  &__external-link-icon {
+    margin-left: 8px;
+    color: $white;
+  }
+
+  &__title-wrapper {
+    padding: 22px;
+    border-bottom: $default-border;
+    background-color: $white;
+  }
+
+  &__object-attributes-wrapper {
+    border-bottom: $default-border;
+  }
+
+  &__object-attribute {
+    min-height: 52px;
+    border-bottom: $default-border;
+    background-color: $white;
+
+    &--shortcut-border {
+      border-bottom: 0;
+
+      .map-object-card__object-attribute-content {
+        border-bottom: $default-border;
+      }
+    }
+  }
+
+  &__object-attribute-content {
+    padding: 20px 16px 20px 0;
+    font-family: 'SanFranciscoMedium', sans-serif;
+    font-size: 16px;
+
+    &--onclick {
+      margin-top: 11px;
+      color: $select-check;
+      font-family: 'SanFranciscoMedium', sans-serif;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  }
+
+  &__object-attribute-icon {
+    padding: 20px;
+    color: $object-card-icon;
+  }
+
+  &__object-title {
+    margin-bottom: 17px;
+    font-family: 'SanFrancisco', sans-serif;
+    font-size: 20px;
+  }
+
+  &__object-category {
+    color: $category-green;
+    font-family: 'SanFrancisco', sans-serif;
+    font-size: 16px;
+  }
+
+  &__object-flag-icons-wrapper {
+    padding: 20px 40px;
+    border-bottom: $default-border;
+    background-color: $white;
+  }
+
+  &__object-flag-icon {
+    width: 38px;
+    height: 32px;
+    fill: $object-card-icon;
+
+    &--selected {
+      fill: $black;
+    }
+  }
+
+  &__object-amount-digit {
+    margin-right: 5px;
+    color: $select-check;
+    font-family: 'SanFranciscoMedium', sans-serif;
+    font-size: 16px;
+  }
+
+  &__object-amount-text {
+    color: $object-card-icon;
+    font-family: 'SanFranciscoBold', sans-serif;
+    font-size: 14px;
+  }
+}

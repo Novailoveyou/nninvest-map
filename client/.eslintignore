@@ -1,0 +1,8 @@
+gulp/**/*.*
+gulpfile.babel.js
+webpack.config.js
+node_modules/**/*.*
+source/assets/**/*.*
+*.min.js
+*.ts
+*.tsx

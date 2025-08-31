@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"
+            xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+            xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">
+    <S:Body>
+        <ns2:getCatalogListResponse xmlns:ns2="http://ehd.mos.com/">
+            <ns2:ehdCatalogs>
+                <ns2:ehdCatalog>
+                    <ns2:id>7431</ns2:id>
+                    <ns2:fullName>Нижегородская область - Деловое окружение</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Деловое окружение</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Деловое окружение</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7444</ns2:id>
+                    <ns2:fullName>Нижегородская область - Инвестплощадки</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Инвестплощадки</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Инвестплощадки</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7457</ns2:id>
+                    <ns2:fullName>Нижегородская область - Полезные ископаемые</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Полезные ископаемые</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Полезные ископаемые</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7484</ns2:id>
+                    <ns2:fullName>Нижегородская область - Аналитика региона</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Аналитика региона</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Аналитика региона</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7485</ns2:id>
+                    <ns2:fullName>Налоговые ставки111</ns2:fullName>
+                    <ns2:technicalName>Налоговые ставки111</ns2:technicalName>
+                    <ns2:shortName>Налоговые ставки111</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7486</ns2:id>
+                    <ns2:fullName>Алгоритм111</ns2:fullName>
+                    <ns2:technicalName>Алгоритм111</ns2:technicalName>
+                    <ns2:shortName>Алгоритм111</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>7509</ns2:id>
+                    <ns2:fullName>Нижегородская область - Региональные меры поддержки</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Региональные меры поддержки</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Региональные меры поддержки</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9091</ns2:id>
+                    <ns2:fullName>Нижегородская область - Индустриальные парки и промышленные технопарки из ГИСП
+                    </ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Индустриальные парки и промышленные технопарки из ГИСП
+                    </ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Индустриальные парки и промышленные технопарки из ГИСП
+                    </ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9231</ns2:id>
+                    <ns2:fullName>Нижегородская область - Льготы для объектов из ГИСП</ns2:fullName>
+                    <ns2:technicalName>Нижегородская область - Льготы для объектов из ГИСП</ns2:technicalName>
+                    <ns2:shortName>Нижегородская область - Льготы для объектов из ГИСП</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9272</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Аналитика региона</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Аналитика региона</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Аналитика региона</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9273</ns2:id>
+                    <ns2:fullName>Алгоритм1111</ns2:fullName>
+                    <ns2:technicalName>Алгоритм1111</ns2:technicalName>
+                    <ns2:shortName>Алгоритм1111</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области, Администрация Нижегородской области, Администрация
+                        Нижегородской области, Администрация Нижегородской области, Администрация Нижегородской области
+                    </ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9274</ns2:id>
+                    <ns2:fullName>Налоговые ставки1111</ns2:fullName>
+                    <ns2:technicalName>Налоговые ставки1111</ns2:technicalName>
+                    <ns2:shortName>Налоговые ставки1111</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области, Администрация Нижегородской области, Администрация
+                        Нижегородской области, Администрация Нижегородской области, Администрация Нижегородской области
+                    </ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9275</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Деловое окружение</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Деловое окружение</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Деловое окружение</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9276</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Инвестплощадки</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Инвестплощадки</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Инвестплощадки</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9277</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Полезные ископаемые</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Полезные ископаемые</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Полезные ископаемые</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>true</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>9278</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Региональные меры поддержки</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Региональные меры поддержки</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Региональные меры поддержки</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>10804</ns2:id>
+                    <ns2:fullName>Информация о резидентах1</ns2:fullName>
+                    <ns2:technicalName>Информация о резидентах1</ns2:technicalName>
+                    <ns2:shortName>Информация о резидентах1</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>13628</ns2:id>
+                    <ns2:fullName>тест_Нижегородская область - Льготы для объектов из ГИСП</ns2:fullName>
+                    <ns2:technicalName>тест_Нижегородская область - Льготы для объектов из ГИСП</ns2:technicalName>
+                    <ns2:shortName>тест_Нижегородская область - Льготы для объектов из ГИСП</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (основные атрибуты объекта)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация Нижегородской области</ns2:oiv>
+                </ns2:ehdCatalog>
+                <ns2:ehdCatalog>
+                    <ns2:id>13629</ns2:id>
+                    <ns2:fullName>Информация о резидентах111</ns2:fullName>
+                    <ns2:technicalName>Информация о резидентах111</ns2:technicalName>
+                    <ns2:shortName>Информация о резидентах111</ns2:shortName>
+                    <ns2:accountingObject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:keywords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                    <ns2:vid>Справочник (дополнительные атрибуты)</ns2:vid>
+                    <ns2:type>Общегородской (общемосковский)</ns2:type>
+                    <ns2:period>По мере поступления изменений из источников актуализации</ns2:period>
+                    <ns2:hasGeo>false</ns2:hasGeo>
+                    <ns2:categories>Нижегородская область - Инвесткарта</ns2:categories>
+                    <ns2:oiv>Администрация г. Санкт-Петербурга, Администрация г. Санкт-Петербурга, Администрация
+                        Нижегородской области, Администрация Нижегородской области, Администрация Нижегородской области
+                    </ns2:oiv>
+                </ns2:ehdCatalog>
+            </ns2:ehdCatalogs>
+        </ns2:getCatalogListResponse>
+    </S:Body>
+</S:Envelope>

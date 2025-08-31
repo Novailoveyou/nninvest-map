@@ -1,0 +1,116 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+@use "../../../styles/fonts" as *;
+
+.municipal-area {
+    position: relative;
+    width: 100%;
+
+    &__input {
+        @extend %action-secondary-accent;
+
+        width: calc(100% - 40px);
+        height: 44px;
+        margin: 20px;
+        padding: 0 46px;
+        border: 2px solid $white;
+        border-radius: 0;
+
+        &:focus {
+            border: 2px solid $line-nn;
+            outline: none;
+        }
+
+        &.placeholder {
+            color: $primary-nn;
+        }
+
+        &:-moz-placeholder {
+            color: $primary-nn;
+        }
+
+        &::-moz-placeholder {
+            color: $primary-nn;
+        }
+
+        &::-webkit-input-placeholder {
+            color: $primary-nn;
+        }
+
+        &:-ms-input-placeholder {
+            color: $primary-nn;
+        }
+    }
+
+    &__select {
+        @extend %action-secondary-accent;
+        // font-size: 1em;
+        text-align-last: center;
+
+        width: calc(100% - 40px);
+        height: 44px;
+        margin: 0 20px 20px;
+        padding: 0 16px;
+        border: 2px solid $white;
+        border-radius: 10px;
+        // font-size: 0.749em;
+        font-size: 1em;
+
+        word-wrap: break-word;
+        text-overflow: inherit;
+        white-space: normal;
+        text-align: start;
+
+        // width: calc(100% - 40px);
+        // height: 44px;
+        // margin: 0;
+        // padding: 0 46px;
+        // border: 2px solid $white;
+        // border-radius: 0;
+        color: $primary-nn !important;
+
+        &:focus {
+            border: 2px solid $line-nn;
+            outline: none;
+        }
+
+        &.placeholder {
+            color: $primary-nn;
+        }
+
+        &:-moz-placeholder {
+            color: $primary-nn;
+        }
+
+        &::-moz-placeholder {
+            color: $primary-nn;
+        }
+
+        &::-webkit-input-placeholder {
+            color: $primary-nn;
+        }
+
+        &:-ms-input-placeholder {
+            color: $primary-nn;
+        }
+    }
+
+    option {
+        @extend %action-secondary-accent;
+
+        // width: calc(100% - 40px);
+        width: 100%;
+        height: 35px;
+        margin: 0;
+        // color: $primary-nn !important;
+        // margin: 20px;
+        // margin-top: 0;
+        padding: 0 46px;
+        border: 2px solid $white;
+        border-radius: 0;
+    }
+
+    &__base-scroll {
+        @include base-scroll($white, $white, #cce3f1);
+    }
+}

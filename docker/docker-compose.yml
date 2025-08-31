@@ -1,0 +1,88 @@
+version: '3'
+services:
+
+  map.synchroniser:
+    image: openjdk:17-alpine
+    restart: always
+    working_dir: /app
+    environment:
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_USER=${DB_USER}
+      - DB_URI=${DB_URI}
+      - MONGO_HOST=${MONGO_HOST}
+      - MONGO_PORT=${MONGO_PORT}
+      - MONGO_DB=${MONGO_DB}
+      - DATE_FORMAT=${DATE_FORMAT}
+      - MAP_TO_GIS=${MAP_TO_GIS}
+      - GIS_TO_MAP=${GIS_TO_MAP}
+      - TIMEOUT=${TIMEOUT}
+      - GIS_USERNAME=${GIS_USERNAME}
+      - GIS_PASSWORD=${GIS_PASSWORD}
+
+      - GIS_INVESTMENT_ENABLED=true
+      - GIS_MINERALS_ENABLED=false
+      - GIS_ENVIRONMENT_ENABLED=false
+    ports:
+      - ${SYNC_DEBUG_PORT}:8000
+    volumes:
+      - ./synchroniser:/app
+    command: sh -c "java -Xmx1024m -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:8000 -jar synchroniser-0.0.1.jar --spring.profiles.active=${PROFILE}"
+    depends_on:
+      - map.postgres
+
+#-------------------------------------
+  map.postgres:
+    image: postgres:12-alpine
+    restart: always
+    ports:
+      - ${POSTGRES_PORT}:5432
+    volumes:
+      #- ./postgres.dump:/dump
+      - ./postgres.data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_DB: ${DB_DATABASE}
+      PGDATA: /var/lib/postgresql/data/pgdata
+#-------------------------------------
+  map.frontend:
+    image: nginx:1.13
+    restart: always
+    ports:
+      - ${HTTP_PORT}:80
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./frontend:/map.frontend
+      - ./logs/frontend:/var/logs
+    depends_on:
+      - map.backend
+
+ #-------------------------------------
+  map.backend:
+    image: node:14-alpine
+    restart: always
+    volumes:
+      - ./backend.map/server.js:/server.js
+      - ./objects:/objects
+    command: node server.js
+
+#-------------------------------------
+  map.mongodb:
+    image: mongo:3.6
+    restart: always
+    environment:
+      - MONGO_DATA_DIR=/data/db
+      - MONGO_LOG_DIR=/opt/mongo.logs
+    ports:
+      - 27000:27017
+    volumes:
+      - ./database:/data/db
+      - ./database.dump:/dump
+      - ./logs/database:/logs
+    command: mongod #--smallfiles # --quiet
+
+#-------------------------------------
+  map.proxy:
+    image: mitmproxy/mitmproxy
+    restart: always
+    command: mitmweb --web-host 0.0.0.0 --mode reverse:${REVERSE_URL}

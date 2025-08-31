@@ -1,0 +1,106 @@
+spring:
+  main:
+    banner-mode: "off"
+  application:
+    name: map-synchroviser
+  data:
+    mongodb:
+      host: ${MONGO_HOST}
+      port: ${MONGO_PORT}
+      database: ${MONGO_DB}
+  datasource:
+    url: ${DB_URI}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    generate-ddl: true
+    #show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          lob:
+            non_contextual_creation: true
+server:
+  port: ${SERVER_PORT}
+
+service:
+  map-to-gis: ${MAP_TO_GIS:false}
+  gis-to-map: ${GIS_TO_MAP:false}
+  timeout: ${TIMEOUT:01:00:00}
+
+soap:
+  url: ${SOAP_URL}
+  username: ${SOAP_USERNAME}
+  password: ${SOAP_PASSWORD}
+
+map:
+  enabled: false
+
+gis:
+  bound-x: 0.004
+  bound-y: 0.004
+  enabled: true
+  granularity: 90
+  print-dictionaries: false
+  investments:
+    type: ${GIS_INVESTMENT_TYPE:PROPERTY}
+    enabled: ${GIS_INVESTMENT_ENABLED}
+    default-status: ${GIS_INVESTMENT_STATUS}
+    category: ${MAP_INVESTMENT_CATEGORY}
+    sync-existing: ${GIS_INVESTMENT_SYNC_EXISTING}
+    sync-new: ${GIS_INVESTMENT_SYNC_NEW}
+    id-property-name: ${GIS_INVESTMENT_ID_PROPERTY_NAME}
+    title-property-name: ${GIS_INVESTMENT_TITLE_PROPERTY_NAME}
+    catalog-id: ${GIS_CATALOG_ID}
+  minerals:
+    type: ${GIS_MINERALS_TYPE}
+    enabled: ${GIS_MINERALS_ENABLED}
+    default-status: ${GIS_MINERALS_STATUS}
+    sync-existing: ${GIS_MINERALS_SYNC_EXISTING}
+    sync-new: ${GIS_MINERALS_SYNC_NEW}
+    id-property-name: ${GIS_MINERALS_ID_PROPERTY_NAME}
+    title-property-name: ${GIS_MINERALS_TITLE_PROPERTY_NAME}
+    catalog-id: ${GIS_CATALOG_ID}
+  environment:
+    type: ${GIS_ENVIRONMENT_TYPE}
+    enabled: ${GIS_ENVIRONMENT_ENABLED}
+    default-status: ${GIS_ENVIRONMENT_STATUS}
+    sync-existing: ${GIS_ENVIRONMENT_SYNC_EXISTING}
+    sync-new: ${GIS_ENVIRONMENT_SYNC_NEW}
+    id-property-name: ${GIS_ENVIRONMENT_ID_PROPERTY_NAME}
+    title-property-name: ${GIS_ENVIRONMENT_TITLE_PROPERTY_NAME}
+    catalog-id: ${GIS_CATALOG_ID}
+
+dictionaries:
+  map:
+    hazard-dictionary:    #409
+      1: I
+      2: II
+      3: III
+      4: IV
+      5: V
+    okved-dictionary:     #110
+    boolean-dictionary:   #0
+      1: true               #
+      2: false              #
+    owning-dictionary:    #413
+      1:                    #Федеральная
+      2:                    #Региональная
+      3:                    #Муниципальная
+      4:                    #Неразграниченная
+      5:                    #Частная
+      6:                    #Государственная до разграничения
+      7:                    #Публично-правовое образование
+    land-dictionary:      #406
+      1: GREENFIELD       #Гринфилд:
+      2: BROWNFIELD       #Браунфилд:
+
+logging:
+  type: debug
+
+
+

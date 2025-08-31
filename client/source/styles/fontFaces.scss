@@ -1,0 +1,167 @@
+@font-face {
+  font-family: 'CuprumRegular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/Cuprum/CuprumRegular/CuprumRegular.eot');
+  src: url('assets/fonts/Cuprum/CuprumRegular/CuprumRegular.eot?#iefix') format('embedded-opentype'), url('assets/fonts/Cuprum/CuprumRegular/CuprumRegular.woff') format('woff'), url('assets/fonts/Cuprum/CuprumRegular/CuprumRegular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CuprumBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/Cuprum/CuprumBold/CuprumBold.eot');
+  src: url('assets/fonts/Cuprum/CuprumBold/CuprumBold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/Cuprum/CuprumBold/CuprumBold.woff') format('woff'), url('assets/fonts/Cuprum/CuprumBold/CuprumBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CuprumItalic';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/Cuprum/CuprumItalic/CuprumItalic.eot');
+  src: url('assets/fonts/Cuprum/CuprumItalic/CuprumItalic.eot?#iefix') format('embedded-opentype'), url('assets/fonts/Cuprum/CuprumItalic/CuprumItalic.woff') format('woff'), url('assets/fonts/Cuprum/CuprumItalic/CuprumItalic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'CuprumBoldItalic';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/Cuprum/CuprumBoldItalic/CuprumBoldItalic.eot');
+  src: url('assets/fonts/Cuprum/CuprumBoldItalic/CuprumBoldItalic.eot?#iefix') format('embedded-opentype'), url('assets/fonts/Cuprum/CuprumBoldItalic/CuprumBoldItalic.woff') format('woff'), url('assets/fonts/Cuprum/CuprumBoldItalic/CuprumBoldItalic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'PTSansRegular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/PTSans/PTSansRegular/PTSansRegular.eot');
+  src: url('assets/fonts/PTSans/PTSansRegular/PTSansRegular.eot?#iefix') format('embedded-opentype'), url('assets/fonts/PTSans/PTSansRegular/PTSansRegular.woff') format('woff'), url('assets/fonts/PTSans/PTSansRegular/PTSansRegular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'PTSansBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/PTSans/PTSansBold/PTSansBold.eot');
+  src: url('assets/fonts/PTSans/PTSansBold/PTSansBold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/PTSans/PTSansBold/PTSansBold.woff') format('woff'), url('assets/fonts/PTSans/PTSansBold/PTSansBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'PTSansItalic';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/PTSans/PTSansItalic/PTSansItalic.eot');
+  src: url('assets/fonts/PTSans/PTSansItalic/PTSansItalic.eot?#iefix') format('embedded-opentype'), url('assets/fonts/PTSans/PTSansItalic/PTSansItalic.woff') format('woff'), url('assets/fonts/PTSans/PTSansItalic/PTSansItalic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'OswaldHeavy';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/OswaldHeavy/Oswaldheavy.woff2') format('woff2'), url('assets/fonts/OswaldHeavy/Oswaldheavy.ttf') format('truetype'), url('assets/fonts/OswaldHeavy/Oswaldheavy.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'OswaldDemiBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/OswaldDemiBold/Oswalddemibold.woff2') format('woff2'), url('assets/fonts/OswaldDemiBold/Oswalddemibold.ttf') format('truetype'), url('assets/fonts/OswaldDemiBold/Oswalddemibold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/Oswald/Oswald-Regular.ttf') format('truetype'), url('assets/fonts/Oswald/oswald-regular-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'OswaldBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/OswaldBold/Oswald-Bold.ttf') format('truetype'), url('assets/fonts/OswaldBold/oswald-bold-webfont.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'OswaldBoldItalic';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/OswaldBoldItalic/Oswald-BoldItalic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Helvetica Neue Cyr Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/HelveticaNeueCyrBold/HelveticaNeueCyr-Bold.eot');
+  src: url('assets/fonts/HelveticaNeueCyrBold/HelveticaNeueCyr-Bold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/HelveticaNeueCyrBold/HelveticaNeueCyr-Bold.woff') format('woff'), url('assets/fonts/HelveticaNeueCyrBold/HelveticaNeueCyr-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SanFrancisco';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/SanFrancisco/SFUIText-Regular.eot?#iefix') format('embedded-opentype'), url('assets/fonts/SanFrancisco/SFUIText-Regular.woff') format('woff'), url('assets/fonts/SanFrancisco/SFUIText-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SanFranciscoBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/SanFrancisco/SFUIText-Bold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/SanFrancisco/SFUIText-Bold.woff') format('woff'), url('assets/fonts/SanFrancisco/SFUIText-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SanFranciscoMedium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/SanFrancisco/SFUIText-Medium.eot?#iefix') format('embedded-opentype'), url('assets/fonts/SanFrancisco/SFUIText-Medium.woff') format('woff'), url('assets/fonts/SanFrancisco/SFUIText-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'MullerMedium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/muller-medium.eot');
+  src: url('assets/fonts/muller-medium.eot?#iefix') format('embedded-opentype'), url('assets/fonts/muller-medium.woff2') format('woff2'), url('assets/fonts/muller-medium.woff') format('woff'), url('assets/fonts/muller-medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'MullerRegular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/muller-regular.eot');
+  src: url('assets/fonts/muller-regular.eot?#iefix') format('embedded-opentype'), url('assets/fonts/muller-regular.woff2') format('woff2'), url('assets/fonts/muller-regular.woff') format('woff'), url('assets/fonts/muller-regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'GeometriaMedium';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/GeometriaMedium/geometriamedium.eot');
+  src: url('assets/fonts/GeometriaMedium/geometriamedium.eot?#iefix') format('embedded-opentype'), url('assets/fonts/GeometriaMedium/geometriamedium.woff2') format('woff2'), url('assets/fonts/GeometriaMedium/geometriamedium.woff') format('woff'), url('assets/fonts/GeometriaMedium/geometriamedium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'GeometriaRegular';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/GeometriaRegular/geometria.eot');
+  src: url('assets/fonts/GeometriaRegular/geometria.eot?#iefix') format('embedded-opentype'), url('assets/fonts/GeometriaRegular/geometria.woff2') format('woff2'), url('assets/fonts/GeometriaRegular/geometria.woff') format('woff'), url('assets/fonts/GeometriaRegular/geometria.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'MullerBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/MullerBold/mullerbold.eot');
+  src: url('assets/fonts/MullerBold/mullerbold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/MullerBold/mullerbold.woff2') format('woff2'), url('assets/fonts/MullerBold/mullerbold.woff') format('woff'), url('assets/fonts/MullerBold/mullerbold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'MullerExtraBold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('assets/fonts/MullerExtraBold/mullerextrabold.eot');
+  src: url('assets/fonts/MullerExtraBold/mullerextrabold.eot?#iefix') format('embedded-opentype'), url('assets/fonts/MullerExtraBold/mullerextrabold.woff2') format('woff2'), url('assets/fonts/MullerExtraBold/mullerextrabold.woff') format('woff'), url('assets/fonts/MullerExtraBold/mullerextrabold.ttf') format('truetype');
+}

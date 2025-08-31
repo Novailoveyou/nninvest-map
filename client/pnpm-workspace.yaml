@@ -1,0 +1,12 @@
+ignoredBuiltDependencies:
+  - pngquant-bin
+
+onlyBuiltDependencies:
+  - core-js
+  - es5-ext
+  - fsevents
+  - gifsicle
+  - history
+  - jss
+  - mozjpeg
+  - optipng-bin

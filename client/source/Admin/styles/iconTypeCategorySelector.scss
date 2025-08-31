@@ -1,0 +1,46 @@
+@use '../../styles/variables' as *;
+.icon-type-category-selector {
+  &__wrapper {
+    margin-bottom: 24px;
+    padding: 12px;
+    border: $default-border;
+  }
+
+  &__icon-item {
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    cursor: pointer;
+
+    svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    #SelectedChild,
+    #Off {
+      display: none;
+    }
+
+    &--highlight {
+        .st0-category {
+          fill: #d3d3d3 !important;
+        }
+        
+        #Selected,
+        #Off {
+            display: none;
+        }
+
+        #SelectedChild {
+            display: block;
+        }
+    }
+
+    &--selected {
+      .st0-category {
+        fill: currentColor;
+      }
+    }
+  }
+}

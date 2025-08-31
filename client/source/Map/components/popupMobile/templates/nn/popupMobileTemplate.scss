@@ -1,0 +1,40 @@
+@use "../../../../../styles/variables" as *;
+
+.marker-popup-nn {
+  &__wrapper-mobile {
+    position: absolute;
+    z-index: 1003;
+    bottom: 0;
+    left: 0;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px;
+    transform: translateY(0);
+    transition: all 500ms;
+    background: $primary-nn;
+  }
+
+  &__wrapper-mobile-header {
+    height: 18px;
+  }
+
+  &__wrapper-mobile-object-category {
+    width: calc(100% - 36px);
+    margin-right: 12px;
+    color: $label-nn;
+    text-transform: uppercase;
+  }
+
+  &__wrapper-mobile-full-info-icon {
+    margin-bottom: 4px;
+    color: $white;
+  }
+
+  &__wrapper-mobile-object-title {
+    margin-bottom: 6px;
+  }
+
+  &__wrapper-mobile-object-address {
+    opacity: 0.54;
+  }
+}

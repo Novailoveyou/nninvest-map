@@ -1,0 +1,37 @@
+.dictionary-list {
+  &__button {
+    flex-shrink: 0;
+  }
+
+  &__filter-wrap {
+    padding: 0 24px !important;
+  }
+
+  &__table {
+    th,
+    td {
+      word-break: keep-all;
+      vertical-align: top;
+    }
+  }
+
+  &__button {
+    word-break: keep-all;
+  }
+}
+
+.input-block {
+  &__icon {
+    top: 12px;
+  }
+
+  &__input-position-wrap {
+    height: 30px;
+  }
+  
+  &__input-wrap {
+    height: 30px;
+
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "catalogsItems": [
+    {
+      "global_id": 23,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 10,
+      "legal_act_file_MAPS": "f75c6103-1a25-4315-b4a3-6bae7f7864d8",
+      "infographics_file_MAPS": "fc3fc16e-f022-4e57-a1dd-306d09f1548a",
+      "signature": 1
+    },
+    {
+      "global_id": 24,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 1,
+      "legal_act_file_MAPS": "4444ad46-8f91-4f8c-a705-538fa21e8502",
+      "infographics_file_MAPS": "c36af362-18d1-4cce-873a-d31a76e544cd",
+      "signature": 1
+    },
+    {
+      "global_id": 25,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 4,
+      "legal_act_file_MAPS": "07cd4ef2-6b7a-4b6e-9024-2f264dcb3fad",
+      "infographics_file_MAPS": "27fc5d95-5783-420f-8365-b418e5274167",
+      "signature": 1
+    },
+    {
+      "global_id": 26,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 6,
+      "legal_act_file_MAPS": "2a88412f-9a2d-425c-81de-07258f1051c4",
+      "infographics_file_MAPS": "5e82f8b7-e1ec-4490-9b61-bdc9fa1e2eea",
+      "signature": 1
+    },
+    {
+      "global_id": 27,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 11,
+      "legal_act_file_MAPS": "2281a10c-fafc-4266-915c-5ca0153806c0",
+      "infographics_file_MAPS": "429666e8-407d-42c5-8987-29d55892a15e",
+      "signature": 1
+    },
+    {
+      "global_id": 28,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 9,
+      "legal_act_file_MAPS": "b3990bfc-e9e9-4c2c-9d83-c9f11ef89223",
+      "infographics_file_MAPS": "6b56f358-456f-4a19-a54e-2c27456ee47b",
+      "signature": 1
+    },
+    {
+      "global_id": 29,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 2,
+      "legal_act_file_MAPS": "b22aeadd-ed3b-4feb-b81e-64019a5bad0d",
+      "infographics_file_MAPS": "3d930caf-6806-4ff0-a07d-853b15ef5fe4",
+      "signature": 1
+    },
+    {
+      "global_id": 30,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 3,
+      "legal_act_file_MAPS": "09b10f93-5519-4ffb-afd7-babc115ffcaa",
+      "infographics_file_MAPS": "a9a2ffd1-a619-48ba-873c-a8a1e1b0d24a",
+      "signature": 1
+    },
+    {
+      "global_id": 31,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 8,
+      "legal_act_file_MAPS": "e2b17dde-1e8d-4bd2-9c23-cdd7750f1e88",
+      "infographics_file_MAPS": "4b9d0d5b-85c8-4729-a6ef-da02fc0676eb",
+      "signature": 1
+    },
+    {
+      "global_id": 32,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 5,
+      "legal_act_file_MAPS": "9694c675-7fb5-4983-b1c1-c7bc47d4c140",
+      "infographics_file_MAPS": "8e9bab5d-e497-44ac-a425-d033b6412164",
+      "signature": 1
+    },
+    {
+      "global_id": 33,
+      "global_object_id": 1528780,
+      "algorithm_dic_MAPS": 7,
+      "legal_act_file_MAPS": "c5df9076-cf4d-4d24-8372-4092f128e1c6",
+      "infographics_file_MAPS": "2c2e4add-8518-4aa8-8090-2d7fb6c38bb1",
+      "signature": 1
+    }
+  ]
+}

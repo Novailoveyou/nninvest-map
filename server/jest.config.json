@@ -1,0 +1,18 @@
+{
+    "verbose": true,
+    "scriptPreprocessor": "./node_modules/ts-jest/preprocessor.js",
+    "testRegex": "(/spec/.*|\\.(test|spec))\\.(ts|js)$",
+    "moduleFileExtensions": [
+      "ts",
+      "js"
+    ],
+    "globals": {
+      "window": {},
+      "ts-jest": {
+        "tsConfigFile": "./tsconfig.json"
+      }
+    },
+    "setupFiles": [
+      "<rootDir>/jest.stubs.js"
+    ]
+  }

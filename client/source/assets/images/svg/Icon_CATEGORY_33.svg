@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 28 28" style="enable-background:new 0 0 28 28;" xml:space="preserve">
+<style type="text/css">
+	.st0-category{fill-rule:evenodd;clip-rule:evenodd;fill:#CFD8DC;}
+	.st1-category{fill:#CFD8DC;}
+</style>
+<path id="Selected" class="st0-category" d="M25.6,0H2.4C1.1,0,0,1.1,0,2.4v23.2C0,26.9,1.1,28,2.4,28h23.2c1.3,0,2.4-1.1,2.4-2.4V2.4
+	C28,1.1,26.9,0,25.6,0z M6.6,15.7H5.7c0.3-4.4,2.5-7.9,6.9-9.1V4.8l3.5,2l3.5,2l-3.5,2l-3.5,2v-2C9.8,11.6,7.6,13.2,6.6,15.7z
+	 M15.4,21.4v1.8l-3.5-2l-3.5-2l3.5-2l3.5-2v2c2.6-0.6,4.8-2,5.8-4.3h1C21.9,17,19.7,20.3,15.4,21.4z"/>
+<g id="SelectedChild">
+	<path class="st1-category" d="M26,0H2C0.9,0,0,0.9,0,2v24c0,1.1,0.9,2,2,2h24c1.1,0,2-0.9,2-2V2C28,0.9,27.1,0,26,0z M27,26c0,0.6-0.4,1-1,1
+		H2c-0.6,0-1-0.4-1-1V2c0-0.6,0.4-1,1-1h24c0.6,0,1,0.4,1,1V26z"/>
+	<path class="st0-category" d="M19.7,8.8l-3.5,2l-3.5,2v-2c-2.8,0.6-5,2.2-6,4.7H5.7c0.3-4.4,2.5-7.9,6.9-9.1V4.8l3.5,2L19.7,8.8L19.7,8.8z
+		 M15.4,17.1v-2l-3.5,2l-3.5,2l3.5,2l3.5,2v-1.8c4.2-1.1,6.5-4.4,6.9-8.6h-1C20.2,15,18,16.5,15.4,17.1z"/>
+</g>
+<g id="Off">
+	<path class="st1-category" d="M26,0H2C0.9,0,0,0.9,0,2v24c0,1.1,0.9,2,2,2h24c1.1,0,2-0.9,2-2V2C28,0.9,27.1,0,26,0z M27,26c0,0.6-0.4,1-1,1
+		H2c-0.6,0-1-0.4-1-1V2c0-0.6,0.4-1,1-1h24c0.6,0,1,0.4,1,1V26z"/>
+	<path class="st0-category" d="M19.7,8.8l-3.5,2l-3.5,2v-2c-2.8,0.6-5,2.2-6,4.7H5.7c0.3-4.4,2.5-7.9,6.9-9.1V4.8l3.5,2L19.7,8.8L19.7,8.8z
+		 M15.4,17.1v-2l-3.5,2l-3.5,2l3.5,2l3.5,2v-1.8c4.2-1.1,6.5-4.4,6.9-8.6h-1C20.2,15,18,16.5,15.4,17.1z"/>
+</g>
+</svg>

@@ -1,0 +1,96 @@
+import { CoordsInterface } from './coords';
+import { IndustryInterface } from './industry';
+import { LanguageEntityInterface } from './language';
+import { ITableItem } from './objectEntity';
+
+export interface CreateObjectPropertiesInterface {
+    remoteId?: string | null;
+    type: string | null;
+    category: string | null;
+    title: LanguageEntityInterface | null;
+    stateObject?: string | null;
+    address: LanguageEntityInterface | null;
+    link?: LanguageEntityInterface | null;
+    photo?: string | null;
+    visualType: string | null;
+    sumInvestments?: string | null;
+    owner?: LanguageEntityInterface | null;
+    contact?: LanguageEntityInterface | null;
+    phone?: LanguageEntityInterface | null;
+    photos?: string[] | null;
+    photoComments?: any[] | null;
+    heating?: boolean | null;
+    gas?: boolean | null;
+    accessRoads?: boolean | null;
+    separateEntry?: boolean | null;
+    typeOfOwnership?: string | null;
+    color?: string | null;
+    weight?: string | null;
+    coords: CoordsInterface[][];
+    status?: string | null;
+    area?: string | null;
+    cadastralNumber?: LanguageEntityInterface | null;
+    dopInfo?: LanguageEntityInterface | null;
+    typeArea?: string | null;
+    distanceToNN?: number | null;
+    municipalArea?: string | null;
+    industry?: string | null;
+    privileges?: LanguageEntityInterface | null;
+    specialization?: LanguageEntityInterface | null;
+    manufacturedProducts?: LanguageEntityInterface | null;
+    workplacesCount?: LanguageEntityInterface | null;
+    landCategory?: string | null;
+    landTenure?: string | null;
+    freeAreas?: LanguageEntityInterface | null;
+    residentsCount?: LanguageEntityInterface | null;
+    expandability?: boolean;
+    isInvestSupport?: boolean;
+    //Вид разрешенного использования (текстовое поле)
+    specialPurpose?: LanguageEntityInterface | null;
+    provisionTerms?: LanguageEntityInterface | null;
+    distanceFromRoad?: number;
+    transportInfrastructureAvailability?: LanguageEntityInterface | null;
+    heatSupply?: LanguageEntityInterface | null;
+    gasSupply?: LanguageEntityInterface | null;
+    powerSupply?: LanguageEntityInterface | null;
+    waterSupply?: LanguageEntityInterface | null;
+    waterDisposal?: LanguageEntityInterface | null;
+    realEstateOnSite?: LanguageEntityInterface | null;
+
+    features?: ITableItem[];
+    taxes?: ITableItem[];
+    site?: LanguageEntityInterface | null;
+    directionActivity?: LanguageEntityInterface | null;
+
+    additionalInvestment?: number | null;
+
+    cadastralCost?: Number;
+    rentCost?: LanguageEntityInterface;
+    hazardClass?: LanguageEntityInterface;
+    restrictions?: LanguageEntityInterface;
+    communicationAndInternet?: LanguageEntityInterface;
+    taxesField?: LanguageEntityInterface;
+    territorialZones?: LanguageEntityInterface;
+
+    externalCode?: string;
+    createDate?: Date;
+    createDateObject?: string;
+    nearestCity?: string;
+    documents?: any[];
+    validityYears?: string;
+    totalArea?: number;
+    possibilityPurchasingObject?: boolean;
+    industries?: IndustryInterface[];
+    services?: LanguageEntityInterface[];
+    additionalServices?: LanguageEntityInterface[];
+    administrator?: LanguageEntityInterface;
+    addressAdministrator?: LanguageEntityInterface;
+    contactAdministrator?: LanguageEntityInterface;
+    time?: LanguageEntityInterface;
+    availabilityFreeCustomZoneRegime?: boolean;
+    residentCondition?: LanguageEntityInterface;
+    minInvestCost?: number;
+    applicationForm?: LanguageEntityInterface;
+    geoType?: any;
+    layer?: string | null;
+}

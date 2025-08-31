@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+      <meta http-equiv="X-UA-Compatible"
+            content="ie=edge">
+      <title>Инвестиционная карта Нижегородской области</title>
+      <meta name="description" content="Инвестиционная карта Нижегородской области – сервис по подбору площадок для инвесторов. Содержит информацию о свободных земельных участках для размещения производства: инвестиционные площадки, ТОСЭР и ОЭЗ, промышленные и индустриальные парки и др. Наличие системы фильтрации по множеству параметров.">
+      <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+            rel="stylesheet">
+      <!-- <link rel="stylesheet"
+            href="assets/leaflet/leaflet.css" />
+      <link rel="stylesheet"
+            href="assets/leaflet/MarkerCluster.css" /> -->
+      <link rel="stylesheet"
+            href="assets/css/preloader.css" />
+      <link rel="stylesheet"
+            href="external.css">
+      <link rel="stylesheet"
+            href="all.css">
+
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="57x57"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="114x114"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="72x72"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="144x144"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="60x60"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="120x120"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="76x76"
+            href="assets/images/favicon.png"
+        />
+        <link
+            rel="shortcut icon"
+            type="image/x-icon"
+            sizes="152x152"
+            href="assets/images/favicon.png"
+        />
+        <script type="text/javascript" >
+            // При шаринге ссылки хэш почему- то не читается, поэтому ссылку создаем через query params
+            const searchParams = new URL(window.location).searchParams;
+            const hashString = searchParams.get("hash");
+            if (hashString) {
+                window.location.replace(`${window.location.origin}${hashString}`);
+            }
+        </script>
+        <!-- Yandex.Metrika counter -->
+        <script type="text/javascript" >
+            (function(m,e,t,r,i,k,a){m[i]=m[i] || function(){(m[i].a=m[i].a || []).push(arguments)};
+            m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+            (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        
+            ym(87579115, "init", {
+                clickmap:true,
+                trackLinks:true,
+                accurateTrackBounce:true
+            });
+        </script>
+        <noscript><div><img src="https://mc.yandex.ru/watch/87579115" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+        <!-- /Yandex.Metrika counter -->
+        <script src="https://api-maps.yandex.ru/2.1/?apikey=ceff844a-801a-4be5-b974-f8e6661a06e5&lang=ru_RU&mode=debug"></script>
+</head>
+
+<body>
+      <div id="app"></div>
+      <div class="preloader" id="preloader_nn">
+            <div class="preloader__title-wrap">
+                  <img class="preloader__text-img"
+                       src="assets/images/nngerb.png">
+                  <div class="preloader__text">
+                        Нижегородская область
+                        <br> Территория инвестиций
+                  </div>
+            </div>
+            <div class="preloader__loading-wrap">
+                  <div class="preloader__loading"></div>
+            </div>
+      </div>
+      <script src="assets/js/config.js"></script>
+      <script src="assets/js/preloader.js"></script>
+      <script src="bundle.js"></script>
+</body>
+
+</html>

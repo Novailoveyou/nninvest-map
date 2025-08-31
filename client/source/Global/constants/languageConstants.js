@@ -1,0 +1,1 @@
+export const LOADING_LANGUAGE = 'LOADING_LANGUAGE';

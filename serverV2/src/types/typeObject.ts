@@ -1,0 +1,16 @@
+type TTypeObject =
+  | 'INVESTMENT_OBJECT'
+  | 'INVESTMENT_SITE'
+  | 'PROPERTY'
+  | 'TASED'
+  | 'SEZ'
+  | 'TARIFF'
+  | 'MINERAL'
+  | 'ENGINEERING'
+  | 'BUSINESS_INCUBATORS'
+  | 'CLUSTER_DEVELOPMENT'
+  | 'ELECTRICITY_OBJECT'
+  | 'RAILWAY'
+  | 'TRANSPORT_INFRASTRUCRURE';
+
+export { TTypeObject };

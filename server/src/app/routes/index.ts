@@ -1,0 +1,36 @@
+import * as core from 'express-serve-static-core';
+import authRoutes from './authRoutes';
+import categoryRoutes from './categoryRoutes';
+import dbRoutes from './dbRoutes';
+import languageRoutes from './languageRoutes';
+import layersRoutes from './layersRoutes';
+import mapRoutes from './mapRoutes';
+import objectRoutes from './objectRoutes';
+import roleGroupRoutes from './roleGroupRoutes';
+import stateObjectRoutes from './stateObjectRoutes';
+import userRoutes from './userRoutes';
+import municipalAreaRoutes from './municipalAreaRoutes';
+import industryRoutes from './industryRoutes';
+import landTenures from './landTenures';
+import landCategories from './landCategories';
+import typeOfOwnerships from './typeOfOwnershipRoutes';
+import objectLayerRoutes from './objectLayerRoutes';
+
+export default (app: core.Express) => {
+    objectRoutes(app);
+    layersRoutes(app);
+    categoryRoutes(app);
+    municipalAreaRoutes(app);
+    landCategories(app);
+    landTenures(app);
+    authRoutes(app);
+    userRoutes(app);
+    roleGroupRoutes(app);
+    industryRoutes(app);
+    stateObjectRoutes(app);
+    languageRoutes(app);
+    mapRoutes(app);
+    typeOfOwnerships(app);
+    dbRoutes(app);
+    objectLayerRoutes(app);
+};

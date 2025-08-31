@@ -1,0 +1,133 @@
+@use "../../../styles/variables" as *;
+
+.categories-filter {
+  &__select-language {
+    position: relative;
+    width: 72px;
+    height: 53px;
+    background: $input-background;
+    cursor: pointer;
+  }
+
+  &__select-language-wrap {
+    position: absolute;
+    z-index: 1006;
+    top: 60px;
+    left: 0;
+    width: 72px;
+    height: auto;
+    box-shadow: 0 2px 12px 1px rgba(0, 0, 0, 0.15);
+
+    &--mobile-view {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &__select-language-back {
+    position: fixed;
+    z-index: 1005;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    cursor: pointer;
+  }
+
+  &__select-language-image {
+    width: 24px;
+    height: 24px;
+    margin-right: 7px;
+  }
+
+  &__header {
+    height: 53px;
+    padding: 0 0 0 17px;
+  }
+
+  &__title {
+    flex-grow: 1;
+
+    &--mobile-view {
+      color: $select-check !important;
+    }
+  }
+
+  &__collapse-button {
+    position: relative;
+    top: 2px;
+    width: 26px;
+    height: 100%;
+    margin-right: 24px;
+    cursor: pointer;
+
+    &--icon {
+      height: 24px;
+      fill: $gray !important;
+      font-size: 24px;
+
+      svg {
+        position: relative;
+        top: -8px;
+        width: 24px !important;
+        height: 24px !important;
+      }
+    }
+
+    &--icon-selected {
+      fill: $select-check !important;
+    }
+
+    &--hide {
+      position: fixed;
+      z-index: 1002;
+      top: 8px;
+      left: 8px;
+      width: 42px;
+      height: 42px;
+      border: 0;
+      border-radius: 50%;
+      background: $white;
+      box-shadow: 0 11px 8px -8px rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+
+      .categories-filter__collapse-button--icon {
+        color: $gray !important;
+      }
+    }
+
+    &--filter {
+      left: 65px;
+    }
+  }
+
+  &__layer-checkbox {
+    width: 26px;
+    height: 26px;
+    border: 3px solid $select-check;
+    border-radius: 2px;
+    cursor: pointer;
+
+    &--selected {
+      background: $select-check;
+
+      i {
+        color: $white;
+      }
+    }
+  }
+
+  &__logo {
+    position: relative;
+    top: 1px;
+    width: 32px;
+    height: 39px;
+    margin-right: 11px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}

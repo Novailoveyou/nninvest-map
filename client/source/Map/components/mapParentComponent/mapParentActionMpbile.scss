@@ -1,0 +1,85 @@
+@use "../../../styles/variables" as *;
+
+.map-parent-action-mobile {
+  &__menu {
+    position: fixed;
+    top: 8px;
+    right: 8px;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: $white;
+    box-shadow: 0px 11px 8px -8px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    z-index: 1002;
+
+    svg {
+      width: 24px !important;
+      height: 24px !important;
+      font-size: 24px;
+      fill: $gray !important;
+    }
+  }
+
+  &__menu-wrap {
+    position: fixed;
+    top: 8px;
+    right: 8px;
+    width: 232px;
+    min-height: 42px;
+    padding: 6px 0;
+    border: 0;
+    background: $white;
+    box-shadow: 0px 11px 8px -8px rgba(0, 0, 0, 0.15);
+    z-index: 1003;
+  }
+
+  &__menu-item-wrap {
+    width: 100%;  
+    height: 36px;
+    cursor: pointer;
+
+    &:hover {
+      background: $hover-gray-color;
+    }
+  }
+
+  &__menu-item-icon {
+    width: 32px;
+    height: 24px;
+    margin: 0 20px 0 10px;
+    text-align: center;
+
+    svg {
+      width: 24px;
+      min-width: 24px;
+      max-width: 24px;
+      height: 24px;
+      min-height: 24px;
+      max-height: 24px;
+      fill: $gray !important;
+      color: $gray !important;
+    }
+
+    &--max-icon {
+      height: 32px;
+      
+      svg {
+        width: 32px;
+        min-width: 32px;
+        max-width: 32px;
+        height: 32px;
+        min-height: 32px;
+        max-height: 32px;
+      }
+    }
+  }
+
+  &__menu-item-separate {
+    width: 100%;  
+    height: 1px;
+    margin: 6px 0;
+    background: $line-color;
+  }
+}

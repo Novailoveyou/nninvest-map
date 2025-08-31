@@ -1,0 +1,8 @@
+.vscode
+/dist
+/server.js
+/data
+/objects
+/*.js.map
+**/node_modules/
+/node_modules/

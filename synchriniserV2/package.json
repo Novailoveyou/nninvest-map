@@ -1,0 +1,45 @@
+{
+  "name": "synchriniserv2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "start": "node dist/app.js",
+    "dev": "ts-node-dev --respawn --transpile-only --require tsconfig-paths/register src/app.ts",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "test:gis": "ts-node-dev --respawn --transpile-only --require tsconfig-paths/register test_data/gisClient.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.8.1",
+  "dependencies": {
+    "axios": "^1.8.4",
+    "dotenv": "16.5.0",
+    "fast-xml-parser": "5.2.0",
+    "mongoose": "8.13.2",
+    "pg": "8.14.1",
+    "soap": "1.1.10",
+    "uuid": "^11.1.0",
+    "xmlbuilder2": "^3.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.14.1",
+    "@types/pg": "^8.11.13",
+    "@typescript-eslint/eslint-plugin": "5.59.11",
+    "@typescript-eslint/parser": "5.59.11",
+    "eslint": "8.29.0",
+    "eslint-config-airbnb-base": "15.0.0",
+    "eslint-config-prettier": "10.1.2",
+    "eslint-import-resolver-typescript": "3.8.3",
+    "eslint-plugin-import": "2.26.0",
+    "eslint-plugin-prettier": "5.2.6",
+    "prettier": "3.5.3",
+    "ts-node-dev": "^2.0.0",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.8.3"
+  }
+}

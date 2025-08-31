@@ -1,0 +1,32 @@
+Для корректной работы базы необходимо создать пользователей
+
+db.createUser(
+{
+    user: "root",
+    pwd: "AaBb1122!!",
+    roles: [
+              { role: "userAdminAnyDatabase", db: "admin" },
+              { role: "readWriteAnyDatabase", db: "admin" },
+              { role: "dbAdminAnyDatabase", db: "admin" },
+              { role: "clusterAdmin", db: "admin" }
+           ]
+})
+
+//этого надо создавать, находясь в базе invest-map
+db.createUser(
+{
+    user: "invest",
+    pwd: "AaBb1122!!",
+    roles: [
+              { role: "readWrite", db: "invest-map" }
+           ]
+})
+
+
+
+установка и запуск сервера Mongo
+
+curl -O https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-3.0.6.tgz
+tar -zxvf mongodb-linux-x86_64-3.0.6.tgz
+sudo mv mongodb-linux-x86_64-3.0.6/ /usr/local/mongodb
+sudo /usr/local/mongodb/bin/mongod --auth &

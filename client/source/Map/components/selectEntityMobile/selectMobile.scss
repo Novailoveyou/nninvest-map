@@ -1,0 +1,85 @@
+@use "../../../styles/variables" as *;
+
+.select-mobile {
+  position: fixed;
+  z-index: 1001;
+  top: 50%;
+  left: 50%;
+  width: calc(100% - 20px);
+  max-width: 600px;
+  height: auto;
+  min-height: 100px;
+  transform: translate(-50%, -50%);
+  background: $white;
+
+  &__back {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba($black, 0.24);
+    cursor: pointer;
+  }
+
+  &__head {
+    padding: 20px 20px 13px;
+  }
+
+  &__head-text {
+    margin-right: 5px;
+  }
+
+  &__close-icon {
+    cursor: pointer;
+  }
+
+  &__item {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 16px;
+    border-bottom: 1px solid $line-nn;
+    cursor: pointer;
+
+    &:last-of-type {
+      border-bottom: 0;
+    }
+  }
+
+  .accordion__item {
+    .select-mobile__item:last-of-type {
+        border-bottom: 1px solid $line-nn;
+    }
+  }
+
+  &__check-wrap {
+    width: 28px;
+  }
+
+  &__icon-wrap {
+    width: 34px;
+  }
+
+  &__icon svg {
+    fill: $disable-nn;
+  }
+
+  &__icon-selected svg {
+    fill: $secondary-accent-nn;
+  }
+
+  &__item-text {
+    &--selected {
+      color: $secondary-accent-nn;
+    }
+  }
+
+  &__check-icon {
+    width: 18px;
+  }
+
+  &__item-wrap {
+    max-height: 500px;
+  }
+}

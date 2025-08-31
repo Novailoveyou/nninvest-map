@@ -1,0 +1,136 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/fonts' as *;
+@use '../../../styles/mixins' as *;
+
+.land-category {
+    position: relative;
+    width: 100%;
+
+    &__select {
+        @extend %action-secondary-accent;
+        // font-size: 1em;
+        text-align-last: center;
+
+        width: calc(100% - 40px);
+        // height: 44px;
+        margin: 0 20px 20px;
+        text-align: center;
+
+         > span {
+             display: none !important;
+         }
+
+         .land__control {
+            border-radius: 0;
+            border: 1px solid white !important;
+            box-shadow: none !important;
+            height: 44px;
+            outline: none !important;
+
+            .land__single-value {
+                font-size: 16px;
+                margin: 0;
+                width: 100%;
+                color: $primary-nn;
+            }
+
+            .land__indicators {
+
+                span {
+                    display: none;
+                }
+                > div {
+                    padding: 0 0 0 2px;
+                    width: 18px;
+
+                    svg {
+                        fill: $primary-nn;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.land__model-single-item {
+    color: $primary-nn;
+    border-radius: 10px;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    height: 44px;
+    font-family: GeometriaMedium, sans-serif;
+    width: 100%;
+    text-align: center;
+    cursor: default;
+
+    > span {
+        padding-left: 20px;
+    }
+    .select-icon {
+        fill: $primary-nn !important;
+        width: 20px !important;
+        max-width: 20px !important;
+        height:20px !important;
+        max-height: 20px !important;
+    }
+}
+
+.land__items-wrap {
+    max-width: min-content;
+    left: 31px !important;
+    border: 1px solid rgba(0,0,0,0.6);
+    box-shadow: 0 4px 4px 2px rgba(0,0,0,0.1);
+    border-radius: 0;
+    font-family: GeometriaMedium, sans-serif;
+
+    @include base-scroll($white, $white, #cce3f1);
+
+    @include maxWidth(990) {
+        max-width: calc(100% - 77px) !important;
+        min-width: calc(100% - 77px) !important;
+    }
+
+    > div {
+        color:  $primary-nn;
+        font-size: 18px;
+        padding: 3px 10px 3px 20px;
+        line-height: 1;
+
+        &:hover {
+            color: white;
+            background-color: #3299FF;
+            cursor: default;
+        }
+    }
+
+    .land__items-item--selected {
+        color: $primary-nn;
+        background-color: white;
+    }
+}
+
+.land-category-wrap {
+    position: relative;
+
+    > .land-category__icon {
+        width: 22px;
+        position: absolute;
+        top: 9px;
+        right: 0;
+        transform: scale(0.85);
+
+        svg {
+            fill: #80c1ee;
+        }
+    }
+
+    &.type-wrap {
+        width: 100%;
+
+        > div {
+            margin-bottom:  10px;
+            text-align: center;
+        }
+    }
+}

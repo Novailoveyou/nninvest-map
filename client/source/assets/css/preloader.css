@@ -1,0 +1,136 @@
+@font-face {
+    font-family: "SanFrancisco";
+    font-style: normal;
+    font-weight: normal;
+    src:
+        url("../fonts/SanFrancisco/SFUIText-Regular.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/SanFrancisco/SFUIText-Regular.woff") format("woff"),
+        url("../fonts/SanFrancisco/SFUIText-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "MullerMedium";
+    font-style: normal;
+    font-weight: normal;
+    src: url("../fonts/muller-medium.eot");
+    src:
+        url("../fonts/muller-medium.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/muller-medium.woff2") format("woff2"),
+        url("../fonts/muller-medium.woff") format("woff"),
+        url("../fonts/muller-medium.ttf") format("truetype");
+}
+
+.preloader {
+    display: none;
+    position: fixed;
+    z-index: 1004;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../images/pattern.png) repeat;
+}
+
+.preloader__img {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    height: 90%;
+    transform: translate(-50%, -50%);
+}
+
+.preloader__title-wrap {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 215px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.preloader__text-img {
+    width: 116px;
+    height: 144px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.preloader__text {
+    color: #fff;
+    font-family: "SanFrancisco";
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.preloader__loading-wrap {
+    position: fixed;
+    z-index: 1005;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #0277bd;
+}
+
+.preloader__loading {
+    position: absolute;
+    width: 0;
+    height: 4px;
+    overflow: hidden;
+    -webkit-animation: mouse-anim 3s steps(100) infinite;
+    animation: mouse-anim 3s steps(100) infinite;
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate;
+    background: #f9ba11;
+}
+
+.preloader__loading-back {
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+#preloader_nn {
+    background-color: #80c1ee;
+    background-image: url(../images/pattern_nn.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+}
+
+#preloader_nn .preloader__title-wrap {
+    width: 280px;
+}
+
+#preloader_nn .preloader__text {
+    font-family: "MullerMedium";
+    font-size: 19px;
+}
+
+#preloader_nn .preloader__text-img {
+    width: 152px;
+}
+
+@-webkit-keyframes mouse-anim {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes mouse-anim {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}

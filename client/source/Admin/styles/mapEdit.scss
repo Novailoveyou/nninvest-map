@@ -1,0 +1,49 @@
+.map-edit {
+  &__wrap {
+    position: relative;
+    width: 100%;
+    height: 650px;  
+    margin-bottom: 24px;
+  }
+
+
+  &__map {
+    width: 100%;
+    height: 650px;  
+  }
+}
+
+.admin-wrap__content-panel {
+    .dictionary-list__filter-wrap {
+      align-items: flex-start;
+
+      .dictionary-list__button {
+        margin-top: 20px;
+        height: 30px;
+        padding: 4px 6px;
+      }
+
+      .ws-react-checkbox {
+        margin-top: 25px;
+      }
+    }
+    .dictionary-list__between {
+        .dictionary-list__filter-wrap {
+            justify-content: space-between;
+        }
+    }
+    
+
+    .dictionary-list__input-wrap {
+
+      .ws-layout-row {
+        align-items: flex-start;
+      }
+
+      .map-edit__wrap {
+        .ws-layout-row {
+            align-items: center;
+        }
+      }
+    }
+}

@@ -1,0 +1,15 @@
+@forward './variables';
+@forward './mixins';
+@forward './fonts';
+@forward './baseComponents/wsReactBaseDictionary';
+@forward './global';
+@forward './spinner';
+@forward "../Admin/styles/index";
+//@use '../Admin/**/*.scss';
+@forward '../Auth/styles/index';
+@forward '../components/component';
+//@use '../Global/**/*.scss'; нет scss файлов
+@forward '../Map/styles/index';
+//@use '../Map/**/*.scss';
+@forward './image-gallery';
+@forward 'ReactToastify';

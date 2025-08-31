@@ -1,0 +1,369 @@
+@use "../../../../../styles/variables" as *;
+@use "../../../../../styles/mixins" as *;
+
+@keyframes animate-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+.map-object-card-nn-wrapper {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    bottom: 0;
+    left: 360px;
+    width: 400px;
+    background-color: $secondary-accent-nn;
+
+    &--left-view {
+        left: 64px;
+    }
+
+    &--mobile-view {
+        right: 0;
+        left: 0;
+        width: 100%;
+        // padding-bottom: 100px;
+    }
+
+    &__external-link {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 54px;
+        padding: 11px 20px;
+        background-color: $label-nn;
+    }
+}
+
+.object-card-data-block__button-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.object-card-data-block__button {
+    background: #75afd8;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white !important;
+    font-size: 14px;
+    margin-left: auto;
+}
+
+.object-card-data-block__button-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.object-card-data-block__button {
+    background: #75afd8;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white !important;
+    font-size: 14px;
+    margin-left: auto;
+}
+
+.object-prop-icon {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 2px solid $label-nn;
+    border-radius: 50px;
+    color: $white;
+    flex-shrink: 0;
+
+    &--fill {
+        background-color: $label-nn;
+    }
+
+    &__flag {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 16px;
+        height: 16px;
+        padding-bottom: 2px;
+        border-radius: 16px;
+        background-color: $secondary-accent-nn;
+
+        &--fill {
+            background-color: $primary-accent-nn;
+        }
+    }
+}
+
+.map-object-card-nn {
+    @include base-scroll($secondary-accent-nn, $secondary-accent-nn, rgba(255, 255, 255, 0.36));
+    height: 100%;
+    padding: 20px;
+    overflow-y: auto;
+
+    &--loading > * {
+        animation: animate-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    &__category {
+        width: calc(100% - 36px);
+    }
+
+    &__close-icon {
+        opacity: 0.34;
+        color: $white;
+        cursor: pointer;
+    }
+
+    &__photo {
+        width: 100%;
+    }
+
+    &__object-state-wrapper {
+        margin-bottom: 12px;
+    }
+
+    &__object-type-area-wrapper {
+        margin-top: -8px;
+    }
+
+    &__phone-number {
+        margin-top: 6px;
+    }
+
+    &__phone-number-icon {
+        margin-right: 12px;
+    }
+
+    &__object-prop-icons {
+        padding: 20px 0;
+        border-top: 2px solid $label-nn;
+        border-bottom: 2px solid $label-nn;
+    }
+
+    &--column {
+        flex-direction: column;
+        color: white;
+
+        .object-card-data-block {
+            padding-left: 10px;
+
+            &__title {
+                color: white;
+            }
+        }
+
+        > div {
+            width: 100%;
+        }
+    }
+}
+
+.object-card-data-block {
+    margin-bottom: 20px;
+
+    &__title {
+        margin-bottom: 6px;
+        opacity: 0.54;
+    }
+
+    &__href {
+        a,
+        a:visited,
+        a:link,
+        a:hover {
+            color: #71bbe9 !important;
+        }
+    }
+
+    & pre {
+        white-space: pre-wrap;
+    }
+}
+
+.object-card-data-table {
+    td,
+    th {
+        font-weight: normal;
+        color: white;
+        width: 33%;
+        border-left: 1px solid white;
+
+        &:first-child {
+            border-left: none;
+        }
+    }
+    th {
+        opacity: 0.54;
+        border-bottom: 1px solid white;
+    }
+    td {
+        padding: 5px;
+        text-align: center;
+    }
+}
+
+.object-info__button {
+    padding-top: 12px;
+    padding-bottom: 12px;
+
+    text-align: center;
+    background-color: #75afd8;
+    color: white;
+
+    cursor: pointer;
+}
+
+.object-card-data-block-row {
+    .object-card-data-block {
+        width: calc(50% - 11px);
+
+        &:first-child {
+            margin-right: 22px;
+        }
+    }
+
+    &--offset {
+        .object-card-data-block {
+            &:first-of-type {
+                width: 42%;
+            }
+            &:last-of-type {
+                width: 58%;
+            }
+        }
+    }
+}
+
+.object-card-badge {
+    padding: 2px 6px;
+    border-radius: 3px;
+    background-color: $label-nn;
+}
+
+.master-photo {
+    width: 100%;
+    height: 310px;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: cover;
+}
+
+.master-photo-not-exist {
+    width: 100%;
+    min-height: 100px;
+    max-width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media screen and (max-width: 990px) {
+    .master-photo-not-exist {
+        width: 300px;
+        min-height: 100px;
+        max-width: 100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.image-gallery-item {
+    // width: 89px;
+    // height: 89px;
+    width: 69px;
+    height: 69px;
+    object-fit: cover;
+}
+
+.default-category {
+    //width: min-content;
+    svg {
+        #Selected,
+        #Off {
+            display: none;
+        }
+
+        .st0-category {
+            fill: #75afd8;
+        }
+
+        .st1-category {
+            display: none;
+        }
+
+        #SelectedChild {
+            display: block;
+        }
+        height: 100px;
+        width: 100px;
+    }
+
+    // display: flex;
+    // align-items: stretch;
+    // justify-content: center;
+}
+
+.category-47 {
+    svg {
+        #Selected,
+        #Off {
+            display: none;
+        }
+
+        .st0-category {
+            fill: rgba($color: #00b00e, $alpha: 0.38);
+        }
+
+        .st1-category {
+            display: none;
+        }
+
+        #SelectedChild {
+            display: block;
+        }
+    }
+}
+
+.category-57-83 {
+    svg {
+        #Selected,
+        #Off {
+            display: none;
+        }
+
+        .st0-category {
+            fill: rgba($color: #9e5a00, $alpha: 0.6);
+        }
+
+        .st1-category {
+            display: none;
+        }
+
+        #SelectedChild {
+            display: block;
+        }
+    }
+}
+
+a.cadastre-link {
+    color: white !important;
+    transition: all .3s;
+
+    &[href] {
+        color: #75afd8 !important;
+        text-decoration: underline !important;
+    }
+}
+
+.has-href-link {
+    a[href] {
+        color: #75afd8 !important;
+        text-decoration: underline !important;
+    }
+}

@@ -1,0 +1,43 @@
+.dictionary-list__tax-table {
+
+      margin-bottom: 20px;
+
+      tr {
+            &:hover {
+                  background-color: white !important;
+            }
+            td {
+                  padding: 0;
+                  // border-right: 1px solid #eceff1;
+                  textarea {
+                        resize: none;
+                        margin-left: 10px;
+                        width: calc(100% - 20px);
+                        min-height: 40px;
+                        height: 100%;
+                        border: none;
+                        border-bottom: 2px solid transparent;
+                        padding: 5px;
+                        background-color: #f9f9fb;
+                        &:focus {
+                              outline: none;
+                              border-bottom: 2px solid #0034a6;
+                        }
+                  }
+
+                  &:last-child {
+                        width: 32px;
+                  }
+            }
+      }
+
+      .dictionary-list__label-item {
+            color: #0034a6;
+            font-size: 13px;
+            text-align: left;
+      }
+
+      thead:last-child {
+            display: none;
+      }
+}

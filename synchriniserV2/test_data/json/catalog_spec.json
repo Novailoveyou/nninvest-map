@@ -1,0 +1,891 @@
+{
+  "ns2:count": 3,
+  "ns2:ehdCommonAttribute": [
+    {
+      "ns2:id": -1,
+      "ns2:typeId": 2,
+      "ns2:name": "global_id",
+      "ns2:type": "INTEGER",
+      "ns2:isPrimaryKey": true,
+      "ns2:isEdit": false,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "global_id",
+      "ns2:maxLength": 100,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -2,
+      "ns2:typeId": 1,
+      "ns2:name": "system_object_id",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "system_object_id",
+      "ns2:maxLength": 100,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141782,
+      "ns2:typeId": 4,
+      "ns2:name": "Регион",
+      "ns2:type": "DICT",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "region_dict_MAPS",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": 520,
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141783,
+      "ns2:typeId": 1,
+      "ns2:name": "Муниципальное образование",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "municipality_string_MAPS",
+      "ns2:maxLength": 500,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141784,
+      "ns2:typeId": 4,
+      "ns2:name": "Категория",
+      "ns2:type": "DICT",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "mineral_objects_categories_MAPS",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": 516,
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": true,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141785,
+      "ns2:typeId": 1,
+      "ns2:name": "Название месторождения",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "deposit_name_MAPS",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141786,
+      "ns2:typeId": 1,
+      "ns2:name": "Наименование курирующей организации",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "name_supervising_organization_MAPS",
+      "ns2:maxLength": 500,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141787,
+      "ns2:typeId": 1,
+      "ns2:name": "Контактная информация курирующей организации",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "contact_inf_supervising_organization_MAPS",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141788,
+      "ns2:typeId": 1,
+      "ns2:name": "Ссылка на сайт курирующей организации",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "website_supervising_organization_MAPS",
+      "ns2:maxLength": 100,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141789,
+      "ns2:typeId": 7,
+      "ns2:name": "Не могу отметить координаты на карте",
+      "ns2:type": "BOOLEAN",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": true,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "coordinate_flag_MAPS",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141790,
+      "ns2:typeId": 4,
+      "ns2:name": "Геотип объекта",
+      "ns2:type": "DICT",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "object_geotype_SubRegIP",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": 439,
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141791,
+      "ns2:typeId": 2,
+      "ns2:name": "Широта объекта в координатах WGS-84",
+      "ns2:type": "INTEGER",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "latitude_MAPS",
+      "ns2:maxLength": 3,
+      "ns2:maxLengthDecimal": 16,
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141792,
+      "ns2:typeId": 2,
+      "ns2:name": "Долгота объекта в координатах WGS-84",
+      "ns2:type": "INTEGER",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "longitude_MAPS",
+      "ns2:maxLength": 3,
+      "ns2:maxLengthDecimal": 16,
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141793,
+      "ns2:typeId": 1,
+      "ns2:name": "Набор координат линии объекта в координатах WGS-84",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "line_coordinates_SubRegIP",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": 141794,
+      "ns2:typeId": 1,
+      "ns2:name": "Набор координат полигона объекта в координатах WGS-84",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": true,
+      "ns2:isReq": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "polygon_coordinates_SubRegIP",
+      "ns2:maxLength": 10000000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -4,
+      "ns2:typeId": 1,
+      "ns2:name": "Состояние подписи",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "signature",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -17,
+      "ns2:typeId": 1,
+      "ns2:name": "тип используемой подписи",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "type_subscribe",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -10,
+      "ns2:typeId": 1,
+      "ns2:name": "тип последнего изменения",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "last_change_type",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -11,
+      "ns2:typeId": 1,
+      "ns2:name": "дата последнего изменения",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "last_change_date",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -12,
+      "ns2:typeId": 1,
+      "ns2:name": "дата подписания",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "sign_date",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -13,
+      "ns2:typeId": 1,
+      "ns2:name": "пользователь/система, производивший изменение",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "last_change_user",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    },
+    {
+      "ns2:id": -16,
+      "ns2:typeId": 1,
+      "ns2:name": "дата создания",
+      "ns2:type": "STRING",
+      "ns2:isPrimaryKey": false,
+      "ns2:isEdit": false,
+      "ns2:isReq": false,
+      "ns2:fieldMask": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:tehName": "create_date",
+      "ns2:maxLength": 4000,
+      "ns2:maxLengthDecimal": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:dictId": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:refCatalog": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeleted": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isDeletedTmp": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      },
+      "ns2:isMulti": false,
+      "ns2:act": {
+        "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "@_xsi:nil": "true"
+      }
+    }
+  ]
+}

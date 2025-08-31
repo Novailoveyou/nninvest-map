@@ -1,0 +1,210 @@
+@use 'fontFaces';
+@use 'variables' as vars;
+@use 'mixins' as mixins;
+
+%title {
+  color: vars.$primary-color;
+  font-family: 'SanFranciscoBold', sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+
+  @include mixins.styleFor(vars.$nnTemplate) {
+    color: vars.$nn-primary-color;
+    font-family: 'GeometriaMedium', sans-serif;
+    font-size: 24px;
+  }
+}
+
+.title {
+  @extend %title;
+}
+
+%subheader-2 {
+  color: vars.$nn-primary-color;
+  font-family: 'GeometriaMedium', sans-serif;
+  font-size: 20px;
+}
+
+.subheader-2 {
+  @extend %subheader-2;
+}
+
+%subheader-2--secondary {
+  @extend %subheader-2;
+
+  color: vars.$secondary-accent-nn;;
+}
+
+.subheader-2--secondary {
+  @extend %subheader-2--secondary;
+}
+
+
+%subheader-1 {
+  color: vars.$nn-primary-color;
+  font-family: 'MullerExtraBold', sans-serif;
+  font-size: 15px;
+}
+
+.subheader-1 {
+  @extend %subheader-1;
+}
+
+%subheader-1--label {
+  @extend %subheader-1;
+
+  color: vars.$label-nn;
+}
+
+.subheader-1--label {
+  @extend %subheader-1--label;
+}
+%body-4 {
+  color: vars.$nn-primary-color;
+  font-family: 'GeometriaRegular', sans-serif;
+  font-size: 18px;
+}
+
+.body-4 {
+  @extend %body-4;
+}
+
+.body-4-white {
+  @extend %body-4;
+
+  color: vars.$white;
+}
+
+.body-4-accent {
+  @extend %body-4;
+
+  color: vars.$secondary-accent-nn;;
+}
+
+%body-3 {
+  color: vars.$nn-primary-color;
+  font-family: 'GeometriaRegular', sans-serif;
+  font-size: 16px;
+}
+
+.body-3 {
+  @extend %body-3;
+}
+
+%body-3--secondary {
+  @extend %body-3;
+
+  color: vars.$secondary-accent-nn;;
+}
+
+.body-3--secondary {
+  @extend %body-3--secondary;
+}
+
+%body-3--disable {
+  @extend %body-3;
+
+  color: vars.$disable-nn;
+}
+
+.body-3--disable {
+  @extend %body-3--disable;
+}
+
+%body-2 {
+  color: vars.$primary-color;
+  font-family: 'SanFranciscoBold', sans-serif;
+  font-size: 14px;
+
+  @include mixins.styleFor(vars.$nnTemplate) {
+    color: vars.$nn-primary-color;
+    font-family: 'GeometriaMedium', sans-serif;
+    font-size: 15px;
+  }
+}
+
+.body-2 {
+  @extend %body-2;
+}
+
+%body-1 {
+  color: vars.$primary-color;
+  font-family: 'SanFrancisco', sans-serif;
+  font-size: 14px;
+
+  @include mixins.styleFor(vars.$nnTemplate) {
+    color: vars.$nn-primary-color;
+    font-family: 'GeometriaRegular', sans-serif;
+  }
+}
+
+.body-1 {
+  @extend %body-1;
+}
+
+%action {
+  color: vars.$nn-primary-color;
+  font-family: 'GeometriaMedium', sans-serif;
+  font-size: 18px;
+}
+
+.action {
+  @extend %action;
+}
+
+%action-secondary-accent {
+  @extend %action;
+
+  color: vars.$secondary-accent-nn;;
+}
+
+.action-secondary-accent {
+  @extend %action-secondary-accent;
+}
+
+%caption {
+  color: vars.$nn-primary-color;
+  font-family: 'GeometriaRegular', sans-serif;
+  font-size: 13px;
+}
+
+.caption {
+  @extend %caption;
+}
+
+%label {
+  color: vars.$nn-primary-color;
+  font-family: 'MullerExtraBold', sans-serif;
+  font-size: 12px;
+}
+
+.label {
+  @extend %label;
+}
+
+%logo {
+  color: vars.$nn-primary-color;
+  font-family: 'MullerBold', sans-serif;
+  font-size: 13px;
+}
+
+.logo {
+  @extend %logo;
+}
+
+%action-2 {
+  color: vars.$primary-accent-nn;
+  font-family: 'GeometriaMedium', sans-serif;
+  font-size: 14px;
+}
+
+.action-2 {
+  @extend %action-2;
+}
+
+.action-1 {
+    color: white;
+    font-family: 'GeometriaMedium', sans-serif;
+    font-size: 14px;
+    background-color: transparent;
+}

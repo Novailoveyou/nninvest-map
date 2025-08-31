@@ -1,0 +1,133 @@
+[
+  {
+    "global_id": 2531125,
+    "system_object_id": "test_1745270876307",
+    "region_dict_MAPS": 1454858,
+    "municipality_string_MAPS": "Муниципальное образование_0",
+    "mineral_objects_categories_MAPS": "1454595;1571411",
+    "deposit_name_MAPS": "Название месторождения_0",
+    "name_supervising_organization_MAPS": "Курирующая организация",
+    "contact_inf_supervising_organization_MAPS": "Контактная информация",
+    "website_supervising_organization_MAPS": "https://example.org",
+    "coordinate_flag_MAPS": {
+      "#text": 0,
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:string"
+    },
+    "object_geotype_SubRegIP": 1,
+    "latitude_MAPS": "56,471856",
+    "longitude_MAPS": "44,318831",
+    "line_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "polygon_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "signature": {
+      "#text": 0,
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:decimal"
+    },
+    "type_subscribe": {
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:string"
+    },
+    "last_change_type": "новый",
+    "last_change_date": "22.04.2025 00:27:58",
+    "sign_date": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "last_change_user": "Нижегородская область - Инвесткарта",
+    "create_date": "22.04.2025 00:27:58"
+  },
+  {
+    "global_id": 2531126,
+    "system_object_id": "test_1745272958705",
+    "region_dict_MAPS": 1454858,
+    "municipality_string_MAPS": "Муниципальное образование_0",
+    "mineral_objects_categories_MAPS": "1454595;1571411",
+    "deposit_name_MAPS": "Название месторождения_0",
+    "name_supervising_organization_MAPS": "Курирующая организация",
+    "contact_inf_supervising_organization_MAPS": "Контактная информация",
+    "website_supervising_organization_MAPS": "https://example.org",
+    "coordinate_flag_MAPS": 1,
+    "object_geotype_SubRegIP": 1,
+    "latitude_MAPS": "56,471856",
+    "longitude_MAPS": "44,318831",
+    "line_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "polygon_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "signature": {
+      "#text": 0,
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:decimal"
+    },
+    "type_subscribe": {
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:string"
+    },
+    "last_change_type": "новый",
+    "last_change_date": "22.04.2025 01:02:40",
+    "sign_date": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "last_change_user": "Нижегородская область - Инвесткарта",
+    "create_date": "22.04.2025 01:02:40"
+  },
+  {
+    "global_id": 2531127,
+    "system_object_id": "test_1745272971938",
+    "region_dict_MAPS": 1454858,
+    "municipality_string_MAPS": "Муниципальное образование_0",
+    "mineral_objects_categories_MAPS": "1454595;1571411",
+    "deposit_name_MAPS": "Название месторождения_0",
+    "name_supervising_organization_MAPS": "Курирующая организация",
+    "contact_inf_supervising_organization_MAPS": "Контактная информация",
+    "website_supervising_organization_MAPS": "https://example.org",
+    "coordinate_flag_MAPS": 1,
+    "object_geotype_SubRegIP": 1,
+    "latitude_MAPS": "56,471856",
+    "longitude_MAPS": "44,318831",
+    "line_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "polygon_coordinates_SubRegIP": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "signature": {
+      "#text": 0,
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:decimal"
+    },
+    "type_subscribe": {
+      "@_xmlns:xs": "http://www.w3.org/2001/XMLSchema",
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:type": "xs:string"
+    },
+    "last_change_type": "новый",
+    "last_change_date": "22.04.2025 01:02:53",
+    "sign_date": {
+      "@_xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+      "@_xsi:nil": "true"
+    },
+    "last_change_user": "Нижегородская область - Инвесткарта",
+    "create_date": "22.04.2025 01:02:53"
+  }
+]

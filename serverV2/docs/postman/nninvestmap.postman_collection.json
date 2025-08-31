@@ -1,0 +1,2347 @@
+{
+	"info": {
+		"_postman_id": "dc0dbcd6-5e56-4254-92ef-c24da3c5b7ca",
+		"name": "nninvestmap",
+		"description": "Запросы для сервера:\n\n/api/auth-service  \n/api/user-service  \n/api/role-group-service  \n/api/type-of-ownerships-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16125841"
+	},
+	"item": [
+		{
+			"name": "userService",
+			"item": [
+				{
+					"name": "operators-list",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/list?pageSize=0&pageNo=1&searchString=&showRemove=false",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "0"
+								},
+								{
+									"key": "pageNo",
+									"value": "1"
+								},
+								{
+									"key": "searchString",
+									"value": ""
+								},
+								{
+									"key": "showRemove",
+									"value": "false"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operatorsById",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/8c167190-ce0c-4bd3-8ff4-039cb131ccdb",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"8c167190-ce0c-4bd3-8ff4-039cb131ccdb"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operators-create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"anton11\",\n    \"password\": \"Zloysanta666\" ,\n    \"firstName\": \"sotnik\",\n    \"secondName\": \"anton\",\n    \"middleName\": \"lelu kazi\",\n    \"email\": \"toxanetoxagmail.com\",\n    \"phone\": \"891584422222\",\n    \"isInvestAuthorized\": false,\n    \"municipalArea\": \"nn\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/create",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operator-update",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"anton0303\",\n    \"password\": \"sbabadook353535\" ,\n    \"firstName\": \"anton\",\n    \"secondName\": \"sotnik\",\n    \"middleName\": \"lelu kazi\",\n    \"email\": \"toxanetoxa@gmail.com\",\n    \"phone\": \"8911111111\",\n    \"isInvestAuthorized\": false,\n    \"municipalArea\": \"nn\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/0566a8fb-4aa6-4d97-af07-4e3900d134d8/update",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"0566a8fb-4aa6-4d97-af07-4e3900d134d8",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operator-update password",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"password\": \"santaKlaus2313%$#\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/0566a8fb-4aa6-4d97-af07-4e3900d134d8/update-password",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"0566a8fb-4aa6-4d97-af07-4e3900d134d8",
+								"update-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operator remove",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"password\": \"santaKlaus2313%$#\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/0566a8fb-4aa6-4d97-af07-4e3900d134d8/remove",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"0566a8fb-4aa6-4d97-af07-4e3900d134d8",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operator activate",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"password\": \"santaKlaus2313%$#\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/0566a8fb-4aa6-4d97-af07-4e3900d134d8/activate",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"0566a8fb-4aa6-4d97-af07-4e3900d134d8",
+								"activate"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "operator deactivate",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"password\": \"santaKlaus2313%$#\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{userService}}/operators/0566a8fb-4aa6-4d97-af07-4e3900d134d8/deactivate",
+							"host": [
+								"{{local}}{{userService}}"
+							],
+							"path": [
+								"operators",
+								"0566a8fb-4aa6-4d97-af07-4e3900d134d8",
+								"deactivate"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "authService",
+			"item": [
+				{
+					"name": "userInfo",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{local}}{{authService}}/userInfo?username=anton&password=Zloysanta666",
+							"host": [
+								"{{local}}{{authService}}"
+							],
+							"path": [
+								"userInfo"
+							],
+							"query": [
+								{
+									"key": "username",
+									"value": "anton"
+								},
+								{
+									"key": "password",
+									"value": "Zloysanta666"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "token",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"anton\",\n    \"password\": \"Zloysanta666\",\n    \"grantType\": \"password\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{authService}}/token",
+							"host": [
+								"{{local}}{{authService}}"
+							],
+							"path": [
+								"token"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "roleGroupService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{roleGroup}}/list?pageSize=10&pageNo=1&searchString=",
+							"host": [
+								"{{local}}{{roleGroup}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "1"
+								},
+								{
+									"key": "searchString",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{roleGroup}}/8e95abd9-3252-4195-b80f-6698a66ee696",
+							"host": [
+								"{{local}}{{roleGroup}}"
+							],
+							"path": [
+								"8e95abd9-3252-4195-b80f-6698a66ee696"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ],\n    \"title\": \"test\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{roleGroup}}/create",
+							"host": [
+								"{{local}}{{roleGroup}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ]\n    // \"title\": \"test23\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{roleGroup}}/069aeb6b-900f-4ecb-9c4a-13caed4983ae/update",
+							"host": [
+								"{{local}}{{roleGroup}}"
+							],
+							"path": [
+								"069aeb6b-900f-4ecb-9c4a-13caed4983ae",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ]\n    // \"title\": \"test23\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{roleGroup}}/069aeb6b-900f-4ecb-9c4a-13caed4983ae/update",
+							"host": [
+								"{{local}}{{roleGroup}}"
+							],
+							"path": [
+								"069aeb6b-900f-4ecb-9c4a-13caed4983ae",
+								"update"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "typeOfOwnershipsService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/list?pageSize=10&pageNo=1&searchString=",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "1"
+								},
+								{
+									"key": "searchString",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/list?pageSize=10&pageNo=1&searchString=",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "1"
+								},
+								{
+									"key": "searchString",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/bacd0d44-f361-4279-a691-4d1c84367465",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"bacd0d44-f361-4279-a691-4d1c84367465"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"title\": {\n    \"RUSSIAN\": \"Тестовая\",\n    \"ENGLISH\": \"tested\",\n    \"JAPANESE\": \"tested\",\n    \"CHINESE\": \"tested\",\n    \"KOREAN\": \"tested\"\n  }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/create",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n            \"RUSSIAN\": \"Тестовая_111\",\n            \"ENGLISH\": \"tested_1212\",\n            \"JAPANESE\": \"tested\",\n            \"CHINESE\": \"tested\",\n            \"KOREAN\": \"tested\"\n        }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/4aa7752c-9228-41ef-a0ba-510a24a86931/update",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"4aa7752c-9228-41ef-a0ba-510a24a86931",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ]\n    // \"title\": \"test23\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{typeOfOwnershipsService}}/069aeb6b-900f-4ecb-9c4a-13caed4983ae/update",
+							"host": [
+								"{{local}}{{typeOfOwnershipsService}}"
+							],
+							"path": [
+								"069aeb6b-900f-4ecb-9c4a-13caed4983ae",
+								"update"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "municipalAreaService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/list",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "pageNo",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/available",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"available"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "pageNo",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/fc2145d8-f0bb-4bcc-8a9b-0b9ad73631c6",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"fc2145d8-f0bb-4bcc-8a9b-0b9ad73631c6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"title\": {\n    \"RUSSIAN\": \"Тестовая\",\n    \"ENGLISH\": \"tested\",\n    \"JAPANESE\": \"tested\",\n    \"CHINESE\": \"tested\",\n    \"KOREAN\": \"tested\"\n  },\n   \"areaContacts\": {\n    \"name\": {\n        \"RUSSIAN\": \"Тестовая\",\n        \"ENGLISH\": \"tested\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\"\n    },\n    \"photo\": \"test.jpg\",\n    \"phone\": \"88005553555\",\n    \"email\": \"example@email.com\",\n    \"post\": \"test posts\"\n   }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/create",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n            \"RUSSIAN\": \"Тестовая_111\",\n            \"ENGLISH\": \"tested_1212\",\n            \"JAPANESE\": \"tested\",\n            \"CHINESE\": \"tested\",\n            \"KOREAN\": \"tested\"\n        }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/cce08ff3-1baf-4126-9e3e-da7c72a0ce42/update",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"cce08ff3-1baf-4126-9e3e-da7c72a0ce42",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ]\n    // \"title\": \"test23\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{municipalArea}}/cce08ff3-1baf-4126-9e3e-da7c72a0ce42/remove",
+							"host": [
+								"{{local}}{{municipalArea}}"
+							],
+							"path": [
+								"cce08ff3-1baf-4126-9e3e-da7c72a0ce42",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "landTenuresService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/list",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "pageNo",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/available",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"available"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "pageNo",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/19f41dae-e6f6-4ac0-b95d-4a23e705f2f4",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"19f41dae-e6f6-4ac0-b95d-4a23e705f2f4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"title\": {\n    \"RUSSIAN\": \"Тестовая\",\n    \"ENGLISH\": \"tested\",\n    \"JAPANESE\": \"tested\",\n    \"CHINESE\": \"tested\",\n    \"KOREAN\": \"tested\"\n  }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/create",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n            \"RUSSIAN\": \"Тестовая_111\",\n            \"ENGLISH\": \"tested_1212\",\n            \"JAPANESE\": \"tested\",\n            \"CHINESE\": \"tested\",\n            \"KOREAN\": \"tested\"\n        }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/1cc05961-7270-4387-837e-77529f500dc8/update",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"1cc05961-7270-4387-837e-77529f500dc8",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"categoryIds\": [\n            \"d798b91b-a274-4ec2-a2c5-4e1d506c6408\",\n            \"f704e93-7658-48a1-b1e3-9ae62763c758\"\n        ]\n    // \"title\": \"test23\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landTenures}}/1cc05961-7270-4387-837e-77529f500dc8/remove",
+							"host": [
+								"{{local}}{{landTenures}}"
+							],
+							"path": [
+								"1cc05961-7270-4387-837e-77529f500dc8",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "layersService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/list?pageSize=10&pageNo=1",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "1"
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/9a89d40f-3e93-4b1d-8ba6-08014cf3e330",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"9a89d40f-3e93-4b1d-8ba6-08014cf3e330"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая\",\n        \"ENGLISH\": \"tested\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\",\n        \"KOREAN\": \"tested\"\n    },\n    \"availableLanguages\": {\n        \"RUSSIAN\": true,\n        \"ENGLISH\": true\n    },\n    \"layers\": [],\n    \"srs\": null,\n    \"status\": \"ACTIVE\",\n    \"url\": \"https://invest-nn.nextgis.com/api/component/render/image?resource=41\",\n    \"version\": \"1.1.1\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/create",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая21\",\n        \"ENGLISH\": \"tested222\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\",\n        \"KOREAN\": \"tested\"\n    },\n    \"availableLanguages\": {\n        \"RUSSIAN\": true,\n        \"ENGLISH\": true\n    },\n    \"layers\": [],\n    \"srs\": null,\n    \"status\": \"ACTIVE\",\n    \"url\": \"https://invest-nn.nextgis.com/api/component/render/image?resource=41\",\n    \"version\": \"1.1.2\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/83e67771-9e6b-45fc-a967-6b0b8b07164a/update",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"83e67771-9e6b-45fc-a967-6b0b8b07164a",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/83e67771-9e6b-45fc-a967-6b0b8b07164a/remove",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"83e67771-9e6b-45fc-a967-6b0b8b07164a",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "info",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"url\": \"https://coverage-map.megafon.ru/{z}/{x}/{y}.png?layers=2g\",\n    \"version\": \"1.1.1\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{layersService}}/info",
+							"host": [
+								"{{local}}{{layersService}}"
+							],
+							"path": [
+								"info"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "Необходимо доработать метод /info"
+		},
+		{
+			"name": "mapService",
+			"item": [
+				{
+					"name": "by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{mapService}}/e3cdd58a-727c-4cca-8f4d-0107cb207704",
+							"host": [
+								"{{local}}{{mapService}}"
+							],
+							"path": [
+								"e3cdd58a-727c-4cca-8f4d-0107cb207704"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10",
+									"disabled": true
+								},
+								{
+									"key": "pageNo",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "searchString",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by object Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{mapService}}/object/4c2a74dd-54a8-4a95-980c-3727faba874e",
+							"host": [
+								"{{local}}{{mapService}}"
+							],
+							"path": [
+								"object",
+								"4c2a74dd-54a8-4a95-980c-3727faba874e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{    \"zoom\": 121,\n    \"lat\": 1111,\n    \"lng\": 2222,\n    \"categories\": [],\n    \"region\": false,\n    \"selectBaseLayer\": \"test\",\n    \"selectLayer\": []\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{mapService}}/create-shared",
+							"host": [
+								"{{local}}{{mapService}}"
+							],
+							"path": [
+								"create-shared"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "languageService",
+			"item": [
+				{
+					"name": "list",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}/api/language-service/list",
+							"host": [
+								"{{local}}"
+							],
+							"path": [
+								"api",
+								"language-service",
+								"list"
+							],
+							"query": [
+								{
+									"key": "client",
+									"value": "khv",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "industryService",
+			"item": [
+				{
+					"name": "list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{industry}}/list?pageSize=10&pageNo=0",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "0"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "available",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{industry}}/available",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"available"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{industry}}/57ea3248-492b-4b11-8727-c8e9bee40072",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"57ea3248-492b-4b11-8727-c8e9bee40072"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая\",\n        \"ENGLISH\": \"tested\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\",\n        \"KOREAN\": \"tested\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{industry}}/create",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая123123\",\n        \"ENGLISH\": \"tested213123\",\n        \"JAPANESE\": \"tested213123\",\n        \"CHINESE\": \"tested213123\",\n        \"KOREAN\": \"tested23123\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{industry}}/125d03e6-a013-482f-8c72-df500b0bec3c/update",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"125d03e6-a013-482f-8c72-df500b0bec3c",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{industry}}/125d03e6-a013-482f-8c72-df500b0bec3c/remove",
+							"host": [
+								"{{local}}{{industry}}"
+							],
+							"path": [
+								"125d03e6-a013-482f-8c72-df500b0bec3c",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "categoryService",
+			"item": [
+				{
+					"name": "category-groups-list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{categoryService}}/category-groups/list?pageSize=10&pageNo=0",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"category-groups",
+								"list"
+							],
+							"query": [
+								{
+									"key": "pageSize",
+									"value": "10"
+								},
+								{
+									"key": "pageNo",
+									"value": "0"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{categoryService}}/categories",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"categories"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "categories  list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{categoryService}}/categories/list",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"categories",
+								"list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/category/0fa25043-521d-4c83-9b7b-f80e14110dee",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"category",
+								"0fa25043-521d-4c83-9b7b-f80e14110dee"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "objects",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"municipalArea\": \"\",\n  \"landCategory\": \"\",\n  \"isInvestSupport\": true,\n  \"excludeTypes\": [],\n  \"layer\": null,\n  \"category\": \"cf21d4cb-5c77-4dab-b6ac-30bc96c1a374\",\n  \"params\": {}\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/objects",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"objects"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "categories-child-by-parent-id",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"parentId\": \"731c7664-7658-4c71-b6ac-022931515909\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/categories-child-by-parent-id",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"categories-child-by-parent-id"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "category create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": {\n        \"RUSSIAN\": \"tested\"\n    },\n    \"fullName\": {\n        \"RUSSIAN\": \"tested\"\n    },\n    \"type\": \"CATEGORY_TASED\",\n    \"category\": null,\n    \"color\":  null,\n    \"parentId\": null,\n    \"status\": \"ACTIVE\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/categories/create",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"categories",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "category update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": {\n        \"RUSSIAN\": \"tested2\"\n    },\n    \"fullName\": {\n        \"RUSSIAN\": \"tested2\"\n    },\n    \"type\": \"CATEGORY_TASED\",\n    \"category\": null,\n    \"color\":  \"#FFFFFF\",\n    \"parentId\": null,\n    \"status\": \"ACTIVE\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/category/c8161c48-0b95-44a5-853f-4673657898f0/update",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"category",
+								"c8161c48-0b95-44a5-853f-4673657898f0",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "category remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": {\n        \"RUSSIAN\": \"tested2\"\n    },\n    \"fullName\": {\n        \"RUSSIAN\": \"tested2\"\n    },\n    \"type\": \"CATEGORY_TASED\",\n    \"category\": null,\n    \"color\":  \"#FFFFFF\",\n    \"parentId\": null,\n    \"status\": \"ACTIVE\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{categoryService}}/category/c8161c48-0b95-44a5-853f-4673657898f0/remove",
+							"host": [
+								"{{local}}{{categoryService}}"
+							],
+							"path": [
+								"category",
+								"c8161c48-0b95-44a5-853f-4673657898f0",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "objectLayer",
+			"item": [
+				{
+					"name": "available",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/available",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"available"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/:id",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/list",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая\",\n        \"ENGLISH\": \"tested\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\",\n        \"KOREAN\": \"tested\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/create",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая123123\",\n        \"ENGLISH\": \"tested213123\",\n        \"JAPANESE\": \"tested213123\",\n        \"CHINESE\": \"tested213123\",\n        \"KOREAN\": \"tested23123\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/c47c288d-4521-47a6-92db-ea06facd62b6/update",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"c47c288d-4521-47a6-92db-ea06facd62b6",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/c47c288d-4521-47a6-92db-ea06facd62b6/remove",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"c47c288d-4521-47a6-92db-ea06facd62b6",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "landCategories",
+			"item": [
+				{
+					"name": "available",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{landCategoriesServices}}/available",
+							"host": [
+								"{{local}}{{landCategoriesServices}}"
+							],
+							"path": [
+								"available"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{landCategoriesServices}}/b4891e57-74fc-4462-a76f-a5ff992ba0bb",
+							"host": [
+								"{{local}}{{landCategoriesServices}}"
+							],
+							"path": [
+								"b4891e57-74fc-4462-a76f-a5ff992ba0bb"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/list",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая\",\n        \"ENGLISH\": \"tested\",\n        \"JAPANESE\": \"tested\",\n        \"CHINESE\": \"tested\",\n        \"KOREAN\": \"tested\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{landCategoriesServices}}/create",
+							"host": [
+								"{{local}}{{landCategoriesServices}}"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": {\n        \"RUSSIAN\": \"Тестовая123123\",\n        \"ENGLISH\": \"tested213123\",\n        \"JAPANESE\": \"tested213123\",\n        \"CHINESE\": \"tested213123\",\n        \"KOREAN\": \"tested23123\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/c47c288d-4521-47a6-92db-ea06facd62b6/update",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"c47c288d-4521-47a6-92db-ea06facd62b6",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "Bearer cVZ2tciqzYFH/0FKlJf0zLM/Kg//JDysPeMCDzp2cfw=",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}{{objectLayer}}/c47c288d-4521-47a6-92db-ea06facd62b6/remove",
+							"host": [
+								"{{local}}{{objectLayer}}"
+							],
+							"path": [
+								"c47c288d-4521-47a6-92db-ea06facd62b6",
+								"remove"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "notFound",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

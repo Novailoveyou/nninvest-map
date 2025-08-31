@@ -1,0 +1,12 @@
+Дев. сервер
+
+213.159.212.157  10009
+root  KJlbHBjhkdbJ%6
+
+ssh -p10009 root@213.159.212.157
+
+статика хабаровск /opt/www/investmap.khv.dev.thewhite.ru
+статика нн /opt/www/investmap.nn.dev.thewhite.ru
+сервер /opt/services/investmap.khv.dev.thewhite.ru
+
+pm2 start server - запуск сервера
